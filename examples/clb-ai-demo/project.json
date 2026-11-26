@@ -1,0 +1,129 @@
+{
+  "name": "Cộng Đồng AI Thực Chiến — Video Quảng Cáo Mẫu",
+  "brand": "CLB AI CỘNG ĐỒNG",
+  "top_badge": "120+ THÀNH VIÊN · 0Đ",
+  "fps": 60,
+  "voice": {
+    "engine": "vieneu",
+    "preset": "Hải Đăng",
+    "speed": 1.06,
+    "edge_fallback_voice": "vi-VN-NamMinhNeural"
+  },
+  "audio": {
+    "bgm_intro": "../../studio/assets/bgm/hook_pulse.mp3",
+    "bgm_main": "../../studio/assets/bgm/cinema_inspire.mp3",
+    "bgm_switch_scene": 2,
+    "target_lufs": -14.5
+  },
+  "scenes": [
+    {
+      "id": "beat_1_hook",
+      "layout": "hook",
+      "title": "Hook 3 giây chặn cuộn",
+      "image": "assets/01_skyline_sunrise.jpg",
+      "kicker": "CỘNG ĐỒNG AI THỰC CHIẾN",
+      "headline": "HÀNG XÓM CÔNG NGHỆ",
+      "headline_line2": "ĐỪNG MÒ AI",
+      "ribbon": "MỘT MÌNH NỮA!",
+      "sfx_in": "whoosh",
+      "sfx": "pin",
+      "speak": "Bạn đang muốn ứng dụng A I vào công việc, nhưng đừng tự ngồi mày mò một mình nữa.",
+      "sub": "Đừng tự ngồi mày mò {amber:AI một mình} nữa!",
+      "pause_after": 0.24
+    },
+    {
+      "id": "beat_2_pain",
+      "layout": "pain",
+      "title": "Nỗi đau tự học rời rạc",
+      "image": "assets/02_founder_evening.jpg",
+      "kicker": "CHỦ DOANH NGHIỆP · FOUNDER · BUILDER",
+      "headline": "Tự mò AI buổi tối",
+      "headline_accent": "quá rối & tốn giờ?",
+      "accent_color": "amber",
+      "pills": [
+        { "dot": "#fbbf24", "text": "Công cụ AI mới ra mỗi tuần — không biết chọn gì" },
+        { "dot": "#fb7185", "text": "Học lý thuyết dài dòng, chưa áp dụng được ngay" }
+      ],
+      "sfx_in": "whoosh",
+      "sfx": "notify",
+      "speak": "Công cụ mới ra mỗi tuần, tự học vừa rối, vừa tốn thời gian mà chưa ra việc thật.",
+      "sub": "Tool mới ra mỗi tuần — tự học vừa {amber:rối}, vừa {red:tốn thời gian}!",
+      "pause_after": 0.24
+    },
+    {
+      "id": "beat_3_flip",
+      "layout": "breakthrough",
+      "title": "Bước ngoặt bình minh",
+      "image": "assets/03_morning_breakthrough.jpg",
+      "kicker": "TỰ ĐỘNG HÓA CÔNG VIỆC THẬT",
+      "headline": "Người xung quanh bạn",
+      "headline_accent": "đã dùng AI mỗi ngày",
+      "accent_color": "emerald",
+      "badge": "✓ Tự động hóa báo cáo, CSKH & nội dung",
+      "sfx_in": "flash",
+      "sfx": "chime",
+      "speak": "Trong khi nhiều chủ cơ sở xung quanh bạn đã dùng A I chạy việc tự động mỗi ngày rồi.",
+      "sub": "Nhiều chủ cơ sở đã dùng {emerald:AI chạy tự động} mỗi ngày!",
+      "pause_after": 0.26
+    },
+    {
+      "id": "beat_4_metric",
+      "layout": "metric",
+      "title": "Bằng chứng cộng đồng thật",
+      "image": "assets/04_cafe_community.jpg",
+      "kicker": "CỘNG ĐỒNG THỰC CHIẾN",
+      "metric_target": 120,
+      "metric_suffix": "+",
+      "metric_label": "Thành viên cùng mở máy chia sẻ thật",
+      "tags": ["Chủ doanh nghiệp", "Founder", "Kỹ sư AI"],
+      "sfx_in": "boom",
+      "sfx": "spark",
+      "speak": "Hơn một trăm hai mươi thành viên từ Chủ doanh nghiệp, Founder đến Kỹ sư đang tụ tập cafe cuối tuần cùng nhau.",
+      "sub": "{emerald:120+ thành viên} — Chủ DN, Founder & Kỹ sư cùng {cyan:Cafe AI}!",
+      "pause_after": 0.26
+    },
+    {
+      "id": "beat_5_montage",
+      "layout": "montage",
+      "title": "4 Mảng ứng dụng làm ra việc ngay",
+      "image": "assets/05_shop_owner.jpg",
+      "image_b": "assets/06_builder_macbook.jpg",
+      "kicker": "KHÔNG CẦN BIẾT LẬP TRÌNH",
+      "headline": "Mang bài toán thật",
+      "headline_accent": "ra bàn gỡ ngay",
+      "accent_color": "amber",
+      "chips": [
+        { "color": "#38bdf8", "text": "⚡ Tự động CSKH" },
+        { "color": "#34d399", "text": "💻 Vibe Code App" },
+        { "color": "#fbbf24", "text": "🎬 AI Video Marketing" },
+        { "color": "#a78bfa", "text": "🤖 AI Agent riêng" }
+      ],
+      "sfx_in": "flash",
+      "sfx": "spark",
+      "speak": "Không cần biết code, bạn chỉ cần mang việc kinh doanh ra bàn: tự động chăm sóc khách, dựng web app, làm video và trợ lý A I riêng.",
+      "sub": "{emerald:Không cần biết code} — {cyan:CSKH}, {emerald:Web App}, {amber:Video} & {sky:AI Agent}!",
+      "pause_after": 0.28
+    },
+    {
+      "id": "beat_6_cta",
+      "layout": "cta",
+      "title": "Cam kết 3 Không & Kêu gọi hành động",
+      "image": "assets/01_skyline_sunrise.jpg",
+      "kicker": "0Đ HỘI PHÍ · KHÔNG BÁN KHÓA HỌC · KHÔNG SPAM",
+      "headline": "HẸN CAFE AI CUỐI TUẦN",
+      "domain": "aihot.vn",
+      "bullets": [
+        "Đăng ký 30 giây · Hoàn toàn miễn phí",
+        "Nhận ngay bộ tài nguyên AI Người mới",
+        "Mở laptop chia sẻ thực chiến cùng cộng đồng"
+      ],
+      "cta_button": "ĐĂNG KÝ NGAY · HOẶC NHẮN TIN →",
+      "footer_note": "Tạo bằng Anti Promo Video Studio · 60fps · VieNeu-TTS",
+      "sfx_in": "whoosh",
+      "sfx": "bell",
+      "speak": "Hoàn toàn miễn phí, không bán khóa học, không spam. Đăng ký ngay tại a i hot chấm v n hoặc nhắn tin để tham gia nhé.",
+      "sub": "Miễn phí 100% — đăng ký tại {emerald:aihot.vn} hoặc {amber:Nhắn tin ngay}!",
+      "pause_after": 1.35
+    }
+  ]
+}

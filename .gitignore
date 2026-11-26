@@ -1,0 +1,27 @@
+# Python & Virtualenv
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & Environment
+.env
+.env.*
+*.key
+*.pem
+cookies*.json
+
+# Build artifacts & rendered videos
+work/
+output/
+dist/
+*.mp4
+*.mov
+*.m4a
+*.wav
+!studio/assets/bgm/*.mp3
+
+# OS files
+.DS_Store
+Thumbs.db

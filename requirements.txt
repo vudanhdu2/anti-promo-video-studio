@@ -1,0 +1,13 @@
+# Core video & audio pipeline
+playwright>=1.48.0
+numpy>=1.26.0
+scipy>=1.13.0
+Pillow>=10.4.0
+soundfile>=0.12.1
+
+# Vietnamese Studio TTS (VieNeu-TTS v3 Turbo ONNX 48kHz — runs fast on CPU & GPU)
+vieneu==3.8.3
+onnxruntime>=1.20.0
+
+# Optional fast draft TTS fallback (only used when explicitly passing --engine edge)
+edge-tts>=7.0.0
