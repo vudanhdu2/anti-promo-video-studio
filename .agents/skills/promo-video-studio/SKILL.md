@@ -13,7 +13,7 @@ Quy trình 6 bước chuẩn điện ảnh giúp **Google Antigravity** tạo ra
 
 1. **Giọng đọc tiếng Việt chuyên nghiệp mặc định là `VieNeu-TTS v3 Turbo` (48kHz)**:
    - Không tự ý hạ cấp sang giọng đọc máy `edge-tts` cho bản giao khách.
-   - Chạy mượt ngay trên CPU/GPU máy cá nhân thông qua `vieneu==3.8.3` + `onnxruntime` (không bắt buộc PyTorch nặng).
+   - Chạy mượt ngay trên CPU/GPU máy cá nhân thông qua `vieneu>=3.8.5` + `onnxruntime` (không bắt buộc PyTorch nặng).
    - Các giọng đọc khuyên dùng:
      - **`Hải Đăng`** *(Nam · miền Bắc · Tự nhiên — khuyên dùng cho quảng cáo cộng đồng / công nghệ / doanh nghiệp)*
      - **`Mai Anh`** *(Nữ · miền Bắc · Tin tức — khuyên dùng cho giới thiệu sản phẩm / review)*
